@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-010112-A9E5-WorstShortestLemniscatePathDiverges",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "5a0a559ae90a9a50643f28f1f1cae3b407a7704c8ed8e4c6079d8d87ba76fdcf",
+      "source": {
+        "revision": "14c0b181c647226c7479ae7a1bf4878aa946d934",
+        "path": "README.md",
+        "sha256": "a26f61b3a0db72bc7e11f0ad3d7dac0541666906e956534c37bf7ad03a0e2559",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Hayman (1974), “New problems,” Problem 4.22. The divergence sentence follows the shortest-length question in Hayman–Lingham, arXiv:1809.07200v2, numbered p. 78 (PDF p. 79). Erdős Problems 1120 states the worst-case interpretation.",
+        "prior_credit": "Hayman attributes the question and divergence prediction to Paul Erdős and the path-existence result to Clunie and Netanyahu. Pendyala’s 2026 preprint gives an eventual lower bound proportional to the square root of the logarithm of the degree and a linear upper bound. / Hayman 将最短路径问题和发散猜想归于 Paul Erdős，将路径存在性归于 Clunie 和 Netanyahu。Pendyala 的 2026 年预印本给出对数平方根量级的下界及线性上界。"
+      },
+      "reading": {
+        "en": {
+          "statement": "For each $f\\in\\mathcal P_n$, let $L(f)$ be the infimum of the lengths of the rectifiable paths for $f$. Use $+\\infty$ if there are no such paths. Define the worst-case value by\n$$\nS(n)=\\sup_{f\\in\\mathcal P_n} L(f).\n$$\nDoes $S(n)$ tend to $+\\infty$ as $n\\to\\infty$? Equivalently, for every finite $B\\ge 0$ there is a positive integer $N$ such that $S(n)>B$ for all $n\\ge N$.",
+          "title": "Erdős’s conjecture on divergence of the worst-case shortest path length to the unit circle",
+          "value": "The proposition makes Erdős’s divergence prediction precise by taking the infimum of rectifiable path lengths for each polynomial and then the supremum over polynomials of each degree."
+        },
+        "zh": {
+          "statement": "对每个 $f\\in\\mathcal P_n$，令 $L(f)$ 为符合条件的可求长路径长度的下确界。若没有这样的路径，则取 $L(f)=+\\infty$。定义最坏情形的数值\n$$\nS(n)=\\sup_{f\\in\\mathcal P_n} L(f).\n$$\n当 $n\\to\\infty$ 时，$S(n)$ 是否趋于 $+\\infty$？等价地，对每个有限的 $B\\ge 0$，是否都存在正整数 $N$，使所有 $n\\ge N$ 都满足 $S(n)>B$？",
+          "title": "Erdős 关于到单位圆的最短路径长度在最坏情形下发散的猜想",
+          "value": "这一命题先对每个多项式的可求长路径长度取下确界，再对每个固定次数的多项式取上确界，从而明确 Erdős 所猜想的发散。"
+        }
+      }
+    }
+  }
 }
